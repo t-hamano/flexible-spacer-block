@@ -43,7 +43,7 @@
 		"@wordpress/env": "^12.1.0",
 		"@wordpress/i18n": "7.1.0",
 		"@wordpress/icons": "^20.0.0",
-		"@wordpress/scripts": "^37.1.0",
+		"@wordpress/scripts": "^37.3.0",
 		"@wordpress/url": "5.1.0",
 		"clsx": "2.1.1",
 		"cross-env": "10.1.0",
